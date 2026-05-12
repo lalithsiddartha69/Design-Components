@@ -1,0 +1,110 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(145deg, #f8fafc 0%, #eef2ff 100%);
+  min-height: 100vh;
+}
+
+.preview-shell {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.preview-title {
+  margin: 0 0 20px;
+  font-size: 1.8rem;
+}
+
+.preview-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card-text {
+  margin: 0 0 8px;
+  color: #334155;
+}
+
+.cta-btn,
+.secondary-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.cta-btn {
+  background: #0f172a;
+  color: #fff;
+}
+
+.secondary-btn {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+.border {
+  border-width: 1px;
+  border-style: solid;
+}
+.border-slate-200 {
+  border-color: #e2e8f0;
+}
+.bg-white {
+  background: #fff;
+}
+.text-slate-950 {
+  color: #020617;
+}
+.shadow-sm {
+  box-shadow: 0 1px 2px rgba(2, 6, 23, 0.08);
+}
+.flex {
+  display: flex;
+}
+.flex-col {
+  flex-direction: column;
+}
+.space-y-1\.5 > * + * {
+  margin-top: 0.375rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.text-2xl {
+  font-size: 1.5rem;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.leading-none {
+  line-height: 1;
+}
+.tracking-tight {
+  letter-spacing: -0.015em;
+}
+.text-sm {
+  font-size: 0.875rem;
+}
+.text-slate-500 {
+  color: #64748b;
+}
+.pt-0 {
+  padding-top: 0;
+}
+.items-center {
+  align-items: center;
+}
